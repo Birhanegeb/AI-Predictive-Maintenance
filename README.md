@@ -280,6 +280,6 @@ For a production-grade extension, the next steps would be:
 
 ## Author
 
-**Birhane** — MSc Data Engineering student
+**Birhane** - MSc Data Engineering student
 
 This project is part of a portfolio demonstrating applied data analysis, machine learning, model evaluation, and industrial problem framing.
